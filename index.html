@@ -42,7 +42,7 @@ h1{font-size:clamp(3.5rem,9.2vw,7.5rem);line-height:.9;font-weight:800;letter-sp
 .ic svg{display:block;width:100%}
 .ic.sigmaquest{--w:33%;--x:5%;--y:2%;--t:-8deg}.ic.blockburst{--w:29%;--x:46%;--y:0%;--t:9deg}
 .ic.signquest{--w:32%;--x:33%;--y:36%;--t:5deg}.ic.glidepath{--w:25%;--x:73%;--y:30%;--t:-10deg}
-.ic.matcha{--w:25%;--x:3%;--y:46%;--t:8deg}.ic.pourfolio{--w:22%;--x:21%;--y:76%;--t:-7deg}.ic.dailyhealth{--w:24%;--x:67%;--y:64%;--t:9deg}
+.ic.matcha{--w:25%;--x:3%;--y:46%;--t:8deg}.ic.pourfolio{--w:22%;--x:21%;--y:76%;--t:-7deg}.ic.econdark{--w:20%;--x:45%;--y:77%;--t:6deg}.ic.dailyhealth{--w:24%;--x:67%;--y:64%;--t:9deg}
 
 .sigmaquest,.indigo{background:var(--indigo);color:#fff}
 .signquest,.orange{background:var(--orange);color:var(--ink)}
@@ -51,7 +51,8 @@ h1{font-size:clamp(3.5rem,9.2vw,7.5rem);line-height:.9;font-weight:800;letter-sp
 .dailyhealth{background:#0A7C5B;color:#fff}
 .blockburst{background:#C6217A;color:#fff}
 .matcha{background:#4A7826;color:#fff}
-.yellow{background:var(--yellow);color:var(--ink)}
+.econdark{background:var(--ink)}
+.yellow,.econ{background:var(--yellow);color:var(--ink)}
 
 section{padding-block:5rem 0}
 h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacing:-.03em;margin-bottom:1.75rem}
@@ -66,9 +67,10 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacin
 .apps svg{width:5rem;margin:0 0 2rem -.35rem}
 .apps .kind{font-weight:600;margin-bottom:.6rem}
 .apps .go{margin-top:auto;padding-top:1.25rem;font-weight:700;text-decoration:underline;text-underline-offset:.25em}
-.more{border:3px dashed var(--ink);background:#FFF4D1}
-.more b{display:block;font-size:4.5rem;line-height:1;font-weight:800;letter-spacing:-.04em;margin-bottom:1.6rem}
-.more h3{margin-bottom:.5rem}
+.more{border:3px dashed var(--ink);background:#FFF4D1;margin-top:1rem}
+.more ul{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem 1.5rem}
+.more b{display:block;font-weight:800}
+.more h3{margin-bottom:1.25rem}
 .models .tile{padding:2rem}
 .fig{font-size:clamp(2.6rem,5.6vw,4.5rem);line-height:1!important;font-weight:800;letter-spacing:-.04em;margin-bottom:1.25rem}
 .models h3{margin-bottom:.4rem}
@@ -95,11 +97,11 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacin
 @media (prefers-reduced-motion:no-preference){
   .ic{animation:drop .7s cubic-bezier(.2,1.2,.4,1) backwards}
   .ic:nth-child(2){animation-delay:.06s}.ic:nth-child(3){animation-delay:.12s}.ic:nth-child(4){animation-delay:.18s}
-  .ic:nth-child(5){animation-delay:.24s}.ic:nth-child(6){animation-delay:.3s}.ic:nth-child(7){animation-delay:.36s}
+  .ic:nth-child(5){animation-delay:.24s}.ic:nth-child(6){animation-delay:.3s}.ic:nth-child(7){animation-delay:.36s}.ic:nth-child(8){animation-delay:.42s}
   @keyframes drop{from{translate:0 -3rem;opacity:0}}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media (max-width:1000px){.apps{grid-template-columns:repeat(2,1fr)}.skills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:1000px){.apps{grid-template-columns:repeat(2,1fr)}.skills,.more ul{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){
   .hero .wrap{grid-template-columns:1fr;padding-block:2rem 3rem}
   .pile{width:min(100%,24rem);margin-inline:auto}
@@ -113,7 +115,7 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacin
 @media (max-width:520px){
   .apps{grid-template-columns:1fr}
   .apps svg{width:4rem;margin-bottom:1rem}
-  .more b{margin-bottom:.75rem}
+  .more ul{grid-template-columns:1fr;gap:.75rem}
 }
 </style>
 </head>
@@ -148,6 +150,7 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacin
       <span class="ic matcha"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 44H92Q92 104 54 104Q16 104 16 44Z" fill="#fff"/><path d="M92 54Q114 52 108 70Q104 82 87 82" fill="none" stroke="#fff" stroke-width="8"/><ellipse cx="54" cy="45" rx="38" ry="10" fill="#C6E59B"/><path d="M42 28Q36 20 42 10M62 28Q56 20 62 10" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></svg></span>
       <span class="ic pourfolio"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M32 10H88Q94 66 60 68Q26 66 32 10Z" fill="#fff"/><path d="M33 34H87Q86 60 60 61Q34 60 33 34Z" fill="#FF8FA8"/><path d="M60 66V106M38 108H82" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg></span>
       <span class="ic dailyhealth"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="10" width="78" height="100" rx="10" fill="#fff"/><rect x="22" y="10" width="16" height="100" rx="8" fill="#B5EBD8"/><path d="M69 80L51 61Q43 48 55 43Q64 41 69 51Q74 41 83 43Q95 48 87 61Z" fill="#12A67C"/></svg></span>
+      <span class="ic econdark"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M18 12V104H108" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 26Q52 72 100 82" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/><path d="M36 82Q80 74 98 24" fill="none" stroke="#FFC83D" stroke-width="10" stroke-linecap="round"/></svg></span>
     </div>
   </div>
 </div>
@@ -155,7 +158,7 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacin
 <section id="bio">
   <div class="wrap">
     <h2>Bio</h2>
-    <p class="big">I&rsquo;m a sophomore at Oregon State University majoring in Data Science and Finance, with a minor in Actuarial Science. I got interested in coding during college and started building my own projects outside of class. Seven of them are now on the App Store, and I made each one solo, from the first design to App Store review.</p>
+    <p class="big">I&rsquo;m a sophomore at Oregon State University majoring in Data Science and Finance, with a minor in Actuarial Science. I got interested in coding during college and started building my own projects outside of class. Eight of them are now on the App Store, and I made each one solo, from the first design to App Store review.</p>
   </div>
 </section>
 
@@ -164,14 +167,27 @@ h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacin
     <h2>Apps on the App Store</h2>
     <ul class="apps">
       <li><a class="tile sigmaquest" href="https://apps.apple.com/app/id6805579459"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M92 34V20H28L62 60L28 100H92V86" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/></svg><h3>SigmaQuest</h3><p class="kind">Learn Statistics</p><p>A full intro statistics course with 112 lessons, 671 questions, and timed practice exams.</p><span class="go">View on the App Store</span></a></li>
+      <li><a class="tile econ" href="https://apps.apple.com/app/id6798856216"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M18 12V104H108" fill="none" stroke="#1D1A3D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 26Q52 72 100 82" fill="none" stroke="#1D1A3D" stroke-width="10" stroke-linecap="round"/><path d="M36 82Q80 74 98 24" fill="none" stroke="#D9472A" stroke-width="10" stroke-linecap="round"/></svg><h3>Econ Daily</h3><p class="kind">Learn Economics</p><p>An economics course with 148 lessons and 820 questions.</p><span class="go">View on the App Store</span></a></li>
       <li><a class="tile signquest" href="https://apps.apple.com/app/id6815418336"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#fff"><rect x="34" y="18" width="13" height="60" rx="6.5"/><rect x="50" y="8" width="13" height="70" rx="6.5"/><rect x="66" y="13" width="13" height="65" rx="6.5"/><rect x="82" y="28" width="13" height="50" rx="6.5"/><path d="M34 58H95V80Q95 112 64 112Q48 112 38 98L14 70Q10 63 16 59Q22 56 27 61L34 68Z"/></g></svg><h3>SignQuest</h3><p class="kind">Learn ASL</p><p>Beginner American Sign Language. 66 lessons covering 82 signs.</p><span class="go">View on the App Store</span></a></li>
       <li><a class="tile glidepath" href="https://apps.apple.com/app/id6814905178"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M8 58L112 12L82 104L56 74Z" fill="#fff"/><path d="M56 74L112 12L44 66L46 100Z" fill="#BFE6FA"/></svg><h3>Glidepath</h3><p class="kind">ASTB-E Prep</p><p>Prep for the ASTB-E aviation test, with 508 questions and an adaptive mock test.</p><span class="go">View on the App Store</span></a></li>
       <li><a class="tile pourfolio" href="https://apps.apple.com/app/id6801222480"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M32 10H88Q94 66 60 68Q26 66 32 10Z" fill="#fff"/><path d="M33 34H87Q86 60 60 61Q34 60 33 34Z" fill="#FF8FA8"/><path d="M60 66V106M38 108H82" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg><h3>Pourfolio</h3><p class="kind">Drink Journal</p><p>A drink journal that reads bottle labels with the camera.</p><span class="go">View on the App Store</span></a></li>
       <li><a class="tile dailyhealth" href="https://apps.apple.com/app/id6812588250"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="10" width="78" height="100" rx="10" fill="#fff"/><rect x="22" y="10" width="16" height="100" rx="8" fill="#B5EBD8"/><path d="M69 80L51 61Q43 48 55 43Q64 41 69 51Q74 41 83 43Q95 48 87 61Z" fill="#12A67C"/></svg><h3>DailyHealth</h3><p class="kind">Private Diary</p><p>Log food, exercise, sleep, and mood. No account needed.</p><span class="go">View on the App Store</span></a></li>
       <li><a class="tile blockburst" href="https://apps.apple.com/app/id6802097602"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#fff"><rect x="12" y="66" width="30" height="30" rx="6"/><rect x="45" y="66" width="30" height="30" rx="6"/><rect x="78" y="66" width="30" height="30" rx="6"/><rect x="45" y="33" width="30" height="30" rx="6" fill="#FFC83D"/></g></svg><h3>BlockBurst</h3><p class="kind">Block Puzzle</p><p>A block puzzle game with a 60-level campaign and a daily challenge.</p><span class="go">View on the App Store</span></a></li>
       <li><a class="tile matcha" href="https://apps.apple.com/app/id6809574669"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 44H92Q92 104 54 104Q16 104 16 44Z" fill="#fff"/><path d="M92 54Q114 52 108 70Q104 82 87 82" fill="none" stroke="#fff" stroke-width="8"/><ellipse cx="54" cy="45" rx="38" ry="10" fill="#C6E59B"/><path d="M42 28Q36 20 42 10M62 28Q56 20 62 10" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></svg><h3>Matcha Shop Tycoon</h3><p class="kind">Business game</p><p>Set prices, manage cash, and franchise a matcha shop.</p><span class="go">View on the App Store</span></a></li>
-      <li><div class="tile more"><b>+8</b><h3>More soon</h3><p>EconQuest, LedgerQuest, Math Quest, ʻŌleloQuest, Cashflow, Derivatives 101, Nova Swarm, and Corvale.</p></div></li>
     </ul>
+    <div class="tile more">
+      <h3>Coming soon</h3>
+      <ul>
+        <li><b>Mathmend</b>Learn and practice math</li>
+        <li><b>Actuary Prep</b>Exams P, FM, FAM, and SRM</li>
+        <li><b>LedgerQuest</b>Learn accounting</li>
+        <li><b>Cashflow</b>Budget and learn</li>
+        <li><b>Derivatives 101</b>Learn options</li>
+        <li><b>ʻŌleloQuest</b>Learn Hawaiian</li>
+        <li><b>Nova Swarm</b>Game</li>
+        <li><b>Corvale</b>Open-world game</li>
+      </ul>
+    </div>
   </div>
 </section>
 
