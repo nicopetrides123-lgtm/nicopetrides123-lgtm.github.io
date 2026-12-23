@@ -2,96 +2,118 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Nicolas Petrides — Portfolio</title>
+<title>Nicolas Petrides | Apps and financial models</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Nicolas Petrides is an Oregon State student in Data Science and Finance who builds and publishes iOS apps and finance models.">
+<meta name="description" content="Nicolas Petrides is an Oregon State student in Data Science and Finance who builds iOS apps and financial models. Looking for a summer 2027 internship.">
+<meta name="theme-color" content="#FFC83D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='42' fill='%234B3FE4'/%3E%3Cpath d='M122 64V50H58L92 90L58 130H122V116' fill='none' stroke='%23fff' stroke-width='14' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#F2F4F7; --ink:#101828; --slate:#566174; --rule:#D5DBE5;
-  --cobalt:#1F4FE0; --mark:#FFE27A; --white:#FFFFFF;
-  --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-}
+:root{--ink:#1D1A3D;--soft:#55516F;--line:#DEDCE8;--paper:#FFFFFF;--yellow:#FFC83D;--indigo:#4B3FE4;--orange:#FF6B4A;--wine:#8E2350;--r:1.5rem}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
-a{color:var(--cobalt);text-underline-offset:.2em}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:2px}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--indigo);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:.5rem}
+.wrap{max-width:72rem;margin:0 auto;padding-inline:1.5rem}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,p{margin:0}
+h1,h2{text-wrap:balance}
 
-/* top bar */
-.bar{position:sticky;top:0;z-index:10;background:rgba(242,244,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:3.5rem}
-.bar .mark{font:800 1rem var(--sans);letter-spacing:-.01em;color:var(--ink);text-decoration:none}
-.bar nav{display:flex;gap:1.25rem;flex-wrap:wrap;font:500 .9375rem var(--sans)}
-.bar nav a{color:var(--slate);text-decoration:none;padding:.25rem 0}
-.bar nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:.35em}
+.bar{position:sticky;top:0;z-index:10;background:var(--yellow)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem}
+.bar a{color:var(--ink);text-decoration:none;font-weight:600}
+.bar .mark{font-weight:800;font-size:1.125rem;white-space:nowrap}
+.bar nav{display:flex;gap:1.5rem}
+.bar nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 
-/* hero */
-.hero{padding-top:5rem;padding-bottom:3.5rem}
-h1{font:800 clamp(3rem,10vw,7.25rem)/.92 var(--sans);letter-spacing:-.045em;margin:0 0 1.5rem}
-.tagline{font:500 clamp(1.15rem,2.4vw,1.5rem)/1.4 var(--sans);color:var(--slate);margin:0 0 3rem;max-width:36rem}
-.summary{margin:0;border-top:2px solid var(--ink)}
-.summary div{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--rule)}
-.summary dt{font:500 .9375rem var(--sans);color:var(--slate)}
-.summary dd{margin:0;font:500 1.0625rem/1.5 var(--sans)}
-@media (prefers-reduced-motion:no-preference){
-  .summary div{animation:row .6s cubic-bezier(.2,.7,.2,1) both}
-  .summary div:nth-child(2){animation-delay:.08s}
-  .summary div:nth-child(3){animation-delay:.16s}
-  .summary div:nth-child(4){animation-delay:.24s}
-  @keyframes row{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero{background:var(--yellow);border-radius:0 0 2.5rem 2.5rem;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2rem;align-items:center;padding-block:3.5rem 5rem}
+h1{font-size:clamp(3.5rem,9.2vw,7.5rem);line-height:.9;font-weight:800;letter-spacing:-.04em}
+.lede{font-size:clamp(1.2rem,2.2vw,1.5rem);line-height:1.4;font-weight:500;margin-top:1.75rem;max-width:30rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.75rem 1.35rem;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:hover{background:#fff;color:var(--ink)}
+.pile{position:relative;aspect-ratio:1/.92}
+.ic{position:absolute;width:var(--w);left:var(--x);top:var(--y);rotate:var(--t);aspect-ratio:1;border-radius:24%;padding:4.5%}
+.ic svg{display:block;width:100%}
+.ic.sigmaquest{--w:33%;--x:5%;--y:2%;--t:-8deg}.ic.blockburst{--w:29%;--x:46%;--y:0%;--t:9deg}
+.ic.signquest{--w:32%;--x:33%;--y:36%;--t:5deg}.ic.glidepath{--w:25%;--x:73%;--y:30%;--t:-10deg}
+.ic.matcha{--w:25%;--x:3%;--y:46%;--t:8deg}.ic.pourfolio{--w:22%;--x:21%;--y:76%;--t:-7deg}.ic.dailyhealth{--w:24%;--x:67%;--y:64%;--t:9deg}
+
+.sigmaquest,.indigo{background:var(--indigo);color:#fff}
+.signquest,.orange{background:var(--orange);color:var(--ink)}
+.glidepath{background:#0F74AB;color:#fff}
+.pourfolio,.wine{background:var(--wine);color:#fff}
+.dailyhealth{background:#0A7C5B;color:#fff}
+.blockburst{background:#C6217A;color:#fff}
+.matcha{background:#4A7826;color:#fff}
+.yellow{background:var(--yellow);color:var(--ink)}
+
+section{padding-block:5rem 0}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.05;font-weight:800;letter-spacing:-.03em;margin-bottom:1.75rem}
+.big{font-size:clamp(1.25rem,2.3vw,1.6rem);line-height:1.45;font-weight:500;max-width:52rem;text-wrap:pretty}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.models{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.tile{border-radius:var(--r);padding:1.5rem}
+.tile h3{font-size:1.4rem;line-height:1.15;font-weight:800;letter-spacing:-.02em}
+.tile p{line-height:1.45}
+.apps li{display:flex}
+.apps .tile{display:flex;flex-direction:column;width:100%;text-decoration:none}
+.apps svg{width:5rem;margin:0 0 2rem -.35rem}
+.apps .kind{font-weight:600;margin-bottom:.6rem}
+.apps .go{margin-top:auto;padding-top:1.25rem;font-weight:700;text-decoration:underline;text-underline-offset:.25em}
+.more{border:3px dashed var(--ink);background:#FFF4D1}
+.more b{display:block;font-size:4.5rem;line-height:1;font-weight:800;letter-spacing:-.04em;margin-bottom:1.6rem}
+.more h3{margin-bottom:.5rem}
+.models .tile{padding:2rem}
+.fig{font-size:clamp(2.6rem,5.6vw,4.5rem);line-height:1!important;font-weight:800;letter-spacing:-.04em;margin-bottom:1.25rem}
+.models h3{margin-bottom:.4rem}
+
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.skills h3{font-size:1.15rem;font-weight:800;margin-bottom:.5rem}
+.skills li{padding:.2rem 0}
+.prose{max-width:42rem}
+.prose p+p{margin-top:1.15rem}
+.contact{margin-top:5rem;background:var(--indigo);color:#fff;border-radius:2.5rem 2.5rem 0 0;padding-block:4.5rem 2rem}
+.contact h2{max-width:44rem;margin-bottom:0}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.solid{background:#fff;color:var(--ink)}
+.contact .btn:hover{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.contact :focus-visible,.apps a:focus-visible{outline-color:var(--yellow)}
+.apps a:focus-visible{outline:4px solid var(--ink)}
+.fine{margin-top:4rem;font-size:.9375rem}
+.fine a{color:#fff}
+
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .apps .tile{transition:transform .2s ease}
+  .apps .tile:hover{transform:rotate(-1.5deg) scale(1.02)}
 }
-
-/* sections */
-section{padding:3.5rem 0;border-top:1px solid var(--rule)}
-.grid{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:2rem 3rem}
-h2{font:800 1.5rem/1.2 var(--sans);letter-spacing:-.02em;margin:0}
-h3{font:700 1.0625rem/1.3 var(--sans);margin:0 0 .6rem}
-.prose{max-width:38rem}
-.prose p{margin:0 0 1.15rem}
-.prose p:last-child{margin-bottom:0}
-
-/* skills */
-.skillgroups{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:2rem}
-.skillgroups ul{list-style:none;margin:0;padding:0;font:400 1rem/1.5 var(--sans)}
-.skillgroups li{padding:.45rem 0;border-bottom:1px solid var(--rule)}
-
-/* projects */
-.sub{margin:2.5rem 0 1rem}
-.sub:first-child{margin-top:0}
-.sub p{margin:0;color:var(--slate);font:400 .9375rem/1.5 var(--sans)}
-.ledger{background:var(--white);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
-.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) 9.5rem;gap:1rem;padding:1.1rem 1.25rem;border-top:1px solid var(--rule);align-items:baseline}
-.row:first-child{border-top:0}
-.row .name{font:700 1.0625rem/1.3 var(--sans)}
-.row .what{font:400 .9375rem/1.55 var(--sans);color:var(--slate)}
-.row .fig{font:700 1rem/1.4 var(--sans);font-variant-numeric:tabular-nums;text-align:right}
-.row .fig span{display:inline-block;background:var(--mark);padding:0 .35em;margin:.1rem 0}
-.apps{list-style:none;margin:0;padding:0;columns:2;column-gap:2.5rem;font:400 1rem/1.5 var(--sans)}
-.apps li{break-inside:avoid;padding:.55rem 0;border-bottom:1px solid var(--rule)}
-.apps b{font-weight:700}
-.soon{font:400 1rem/1.7 var(--sans);color:var(--slate);margin:0;max-width:40rem}
-
-/* footer */
-footer{border-top:2px solid var(--ink);padding:2rem 0 3rem;font:400 .9375rem var(--sans);color:var(--slate)}
-footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-footer a{margin-right:1.25rem}
-footer a:last-child{margin-right:0}
-
+@media (prefers-reduced-motion:no-preference){
+  .ic{animation:drop .7s cubic-bezier(.2,1.2,.4,1) backwards}
+  .ic:nth-child(2){animation-delay:.06s}.ic:nth-child(3){animation-delay:.12s}.ic:nth-child(4){animation-delay:.18s}
+  .ic:nth-child(5){animation-delay:.24s}.ic:nth-child(6){animation-delay:.3s}.ic:nth-child(7){animation-delay:.36s}
+  @keyframes drop{from{translate:0 -3rem;opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:1000px){.apps{grid-template-columns:repeat(2,1fr)}.skills{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){
-  .hero{padding-top:3rem;padding-bottom:2.5rem}
-  .grid{grid-template-columns:1fr;gap:1.25rem}
-  .summary div{grid-template-columns:1fr;gap:.1rem}
-  .row{grid-template-columns:1fr;gap:.25rem}
-  .row .fig{text-align:left}
-  .apps{columns:1}
-  .bar nav{gap:.9rem;font-size:.875rem}
+  .hero .wrap{grid-template-columns:1fr;padding-block:2rem 3rem}
+  .pile{width:min(100%,24rem);margin-inline:auto}
+  h1{font-size:clamp(3.5rem,20vw,6rem)}
   .bar .mark{display:none}
+  .bar nav{width:100%;justify-content:space-between;gap:.75rem}
+  .models{grid-template-columns:1fr}
+  .apps{grid-template-columns:repeat(2,1fr)}
+  section{padding-top:4rem}
+}
+@media (max-width:520px){
+  .apps{grid-template-columns:1fr}
+  .apps svg{width:4rem;margin-bottom:1rem}
+  .more b{margin-bottom:.75rem}
 }
 </style>
 </head>
@@ -102,146 +124,99 @@ footer a:last-child{margin-right:0}
     <a class="mark" href="#top">Nicolas Petrides</a>
     <nav aria-label="Sections">
       <a href="#bio">Bio</a>
-      <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
-      <a href="#goals">Where I'm Headed</a>
-<a href="#contact">Contact</a>
-      <a href="/legal/">Privacy policies &amp; terms</a>
+      <a href="#skills">Skills</a>
+      <a href="#goals">Goals</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
-  <div class="wrap hero">
-    <h1>Nicolas Petrides</h1>
-    <p class="tagline">iOS apps for learning, planning, and play.</p>
-    <dl class="summary">
-      <div><dt>School</dt><dd>Oregon State University, sophomore</dd></div>
-      <div><dt>Studying</dt><dd>Data Science and Finance, with a minor in Actuarial Science</dd></div>
-      <div><dt>Published</dt><dd>7 apps on the Apple App Store</dd></div>
-      <div><dt>Looking for</dt><dd>A summer internship in data science, finance, or actuarial work</dd></div>
-    </dl>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Nicolas Petrides</h1>
+      <p class="lede">I build apps and financial models. I&rsquo;m looking for a summer 2027 internship in data science, finance, or actuarial work.</p>
+      <div class="cta"><a class="btn solid" href="/resume.pdf">See my resume</a><a class="btn" href="#projects">See my projects</a></div>
+    </div>
+    <div class="pile" aria-hidden="true">
+      <span class="ic sigmaquest"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M92 34V20H28L62 60L28 100H92V86" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
+      <span class="ic blockburst"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#fff"><rect x="12" y="66" width="30" height="30" rx="6"/><rect x="45" y="66" width="30" height="30" rx="6"/><rect x="78" y="66" width="30" height="30" rx="6"/><rect x="45" y="33" width="30" height="30" rx="6" fill="#FFC83D"/></g></svg></span>
+      <span class="ic signquest"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#fff"><rect x="34" y="18" width="13" height="60" rx="6.5"/><rect x="50" y="8" width="13" height="70" rx="6.5"/><rect x="66" y="13" width="13" height="65" rx="6.5"/><rect x="82" y="28" width="13" height="50" rx="6.5"/><path d="M34 58H95V80Q95 112 64 112Q48 112 38 98L14 70Q10 63 16 59Q22 56 27 61L34 68Z"/></g></svg></span>
+      <span class="ic glidepath"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M8 58L112 12L82 104L56 74Z" fill="#fff"/><path d="M56 74L112 12L44 66L46 100Z" fill="#BFE6FA"/></svg></span>
+      <span class="ic matcha"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 44H92Q92 104 54 104Q16 104 16 44Z" fill="#fff"/><path d="M92 54Q114 52 108 70Q104 82 87 82" fill="none" stroke="#fff" stroke-width="8"/><ellipse cx="54" cy="45" rx="38" ry="10" fill="#C6E59B"/><path d="M42 28Q36 20 42 10M62 28Q56 20 62 10" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></svg></span>
+      <span class="ic pourfolio"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M32 10H88Q94 66 60 68Q26 66 32 10Z" fill="#fff"/><path d="M33 34H87Q86 60 60 61Q34 60 33 34Z" fill="#FF8FA8"/><path d="M60 66V106M38 108H82" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg></span>
+      <span class="ic dailyhealth"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="10" width="78" height="100" rx="10" fill="#fff"/><rect x="22" y="10" width="16" height="100" rx="8" fill="#B5EBD8"/><path d="M69 80L51 61Q43 48 55 43Q64 41 69 51Q74 41 83 43Q95 48 87 61Z" fill="#12A67C"/></svg></span>
+    </div>
   </div>
-
-  <section id="bio">
-    <div class="wrap grid">
-      <h2>Bio</h2>
-      <div class="prose">
-        <p>I am a sophomore at Oregon State University, majoring in Data Science and Finance with a minor in Actuarial Science. I hope to build a career that combines the skills I am learning from my majors. During college I developed an interest in coding, which led me to build my own solo projects outside of class and publish them on the Apple App Store. I was drawn to data science because I believe it is the future.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="wrap grid">
-      <h2>Skills</h2>
-      <div class="skillgroups">
-        <div>
-          <h3>Build and analyze</h3>
-          <ul>
-            <li>Python and data science coursework</li>
-            <li>Swift / SwiftUI app development</li>
-            <li>Microsoft Excel</li>
-            <li>Financial models</li>
-            <li>Xcode</li>
-            <li>AI tools</li>
-            <li>Calculus</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Work with people</h3>
-          <ul>
-            <li>Communication and personal conversations</li>
-            <li>Public speaking</li>
-            <li>Time management</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Off the clock</h3>
-          <ul>
-            <li>Mountain biking</li>
-            <li>Skiing</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="wrap grid">
-      <h2>Projects</h2>
-      <div>
-        <div class="sub"><h3>Finance models</h3></div>
-        <div class="ledger">
-          <div class="row">
-            <div class="name">OpenText LBO model</div>
-            <div class="what">Leveraged buyout model.</div>
-            <div class="fig"><span>17.3% IRR</span><br><span>2.2x MOIC</span></div>
-          </div>
-          <div class="row">
-            <div class="name">Mondelez and Hershey merger model</div>
-            <div class="what">Merger model with accretion/dilution analysis.</div>
-            <div class="fig"><span>$64B deal</span></div>
-          </div>
-          <div class="row">
-            <div class="name">SpaceX IPO valuation</div>
-            <div class="what">Segmented DCF.</div>
-            <div class="fig"></div>
-          </div>
-          <div class="row">
-            <div class="name">Petrides Fund</div>
-            <div class="what">Hypothetical money market fund with an options overlay.</div>
-            <div class="fig"><span>$100M</span></div>
-          </div>
-        </div>
-
-        <div class="sub"><h3>Apps live on the App Store</h3></div>
-        <ul class="apps">
-          <li><b>SigmaQuest:</b> Learn Statistics</li>
-          <li><b>SignQuest:</b> Learn ASL</li>
-          <li><b>Glidepath:</b> ASTB-E Prep</li>
-          <li><b>Pourfolio:</b> Drink Journal</li>
-          <li><b>DailyHealth:</b> Private Diary</li>
-          <li><b>BlockBurst:</b> Block Puzzle</li>
-          <li><b>Matcha Shop Tycoon</b></li>
-        </ul>
-
-        <div class="sub"><h3>Coming soon</h3></div>
-        <p class="soon">EconQuest, LedgerQuest, Math Quest, ʻŌleloQuest, Cashflow, Derivatives 101, Nova Swarm, and Corvale.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="goals">
-    <div class="wrap grid">
-      <h2>Where I'm Headed</h2>
-      <div class="prose">
-        <p>My goal is to build a career in data science, finance, or actuarial science, ideally one that lets me use all three to help people make better decisions with uncertain information. I am majoring in Data Science and Finance with a minor in Actuarial Science at Oregon State, and what connects them is a single question: how do you reason well when you cannot know what happens next?</p>
-        <p>I already practice this outside of class. I trade options, which means constantly estimating probabilities and sizing risk, and I have published several iOS apps on the App Store on my own. Building them taught me to take a messy idea all the way to a working product that real people use.</p>
-        <p>When I did the job scavenger hunt and my skills self-reflection in this course, the postings that interested me kept asking for Python, SQL, statistics, and the ability to explain results to people who are not technical. I am building Python and statistics through my coursework, and communication is the skill I want to push hardest, which is a big reason I am building this portfolio.</p>
-        <p>My short-term goal is to land an internship this summer in data science, finance, or actuarial work so I can see which field I am best at and enjoy most. Until then I will keep applying, keep improving my data science skills, and keep building apps. Longer term, I want to be the person who can both build the model and explain it to the people relying on it.</p>
-      </div>
-    </div>
-  </section>
-<section id="contact">
-<div class="wrap grid">
-<h2>Contact</h2>
-<div class="prose">
-<p><a href="https://www.linkedin.com/in/nicolas-petrides">LinkedIn: linkedin.com/in/nicolas-petrides</a></p>
-<p><a href="https://github.com/nicopetrides123-lgtm">GitHub: github.com/nicopetrides123-lgtm</a></p>
-<p><a href="/resume.pdf">Resume (PDF)</a></p>
 </div>
-</div>
+
+<section id="bio">
+  <div class="wrap">
+    <h2>Bio</h2>
+    <p class="big">I&rsquo;m a sophomore at Oregon State University majoring in Data Science and Finance, with a minor in Actuarial Science. I got interested in coding during college and started building my own projects outside of class. Seven of them are now on the App Store, and I made each one solo, from the first design to App Store review.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Apps on the App Store</h2>
+    <ul class="apps">
+      <li><a class="tile sigmaquest" href="https://apps.apple.com/app/id6805579459"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M92 34V20H28L62 60L28 100H92V86" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/></svg><h3>SigmaQuest</h3><p class="kind">Learn Statistics</p><p>A full intro statistics course with 112 lessons, 671 questions, and timed practice exams.</p><span class="go">View on the App Store</span></a></li>
+      <li><a class="tile signquest" href="https://apps.apple.com/app/id6815418336"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#fff"><rect x="34" y="18" width="13" height="60" rx="6.5"/><rect x="50" y="8" width="13" height="70" rx="6.5"/><rect x="66" y="13" width="13" height="65" rx="6.5"/><rect x="82" y="28" width="13" height="50" rx="6.5"/><path d="M34 58H95V80Q95 112 64 112Q48 112 38 98L14 70Q10 63 16 59Q22 56 27 61L34 68Z"/></g></svg><h3>SignQuest</h3><p class="kind">Learn ASL</p><p>Beginner American Sign Language. 66 lessons covering 82 signs.</p><span class="go">View on the App Store</span></a></li>
+      <li><a class="tile glidepath" href="https://apps.apple.com/app/id6814905178"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M8 58L112 12L82 104L56 74Z" fill="#fff"/><path d="M56 74L112 12L44 66L46 100Z" fill="#BFE6FA"/></svg><h3>Glidepath</h3><p class="kind">ASTB-E Prep</p><p>Prep for the ASTB-E aviation test, with 508 questions and an adaptive mock test.</p><span class="go">View on the App Store</span></a></li>
+      <li><a class="tile pourfolio" href="https://apps.apple.com/app/id6801222480"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M32 10H88Q94 66 60 68Q26 66 32 10Z" fill="#fff"/><path d="M33 34H87Q86 60 60 61Q34 60 33 34Z" fill="#FF8FA8"/><path d="M60 66V106M38 108H82" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg><h3>Pourfolio</h3><p class="kind">Drink Journal</p><p>A drink journal that reads bottle labels with the camera.</p><span class="go">View on the App Store</span></a></li>
+      <li><a class="tile dailyhealth" href="https://apps.apple.com/app/id6812588250"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="10" width="78" height="100" rx="10" fill="#fff"/><rect x="22" y="10" width="16" height="100" rx="8" fill="#B5EBD8"/><path d="M69 80L51 61Q43 48 55 43Q64 41 69 51Q74 41 83 43Q95 48 87 61Z" fill="#12A67C"/></svg><h3>DailyHealth</h3><p class="kind">Private Diary</p><p>Log food, exercise, sleep, and mood. No account needed.</p><span class="go">View on the App Store</span></a></li>
+      <li><a class="tile blockburst" href="https://apps.apple.com/app/id6802097602"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#fff"><rect x="12" y="66" width="30" height="30" rx="6"/><rect x="45" y="66" width="30" height="30" rx="6"/><rect x="78" y="66" width="30" height="30" rx="6"/><rect x="45" y="33" width="30" height="30" rx="6" fill="#FFC83D"/></g></svg><h3>BlockBurst</h3><p class="kind">Block Puzzle</p><p>A block puzzle game with a 60-level campaign and a daily challenge.</p><span class="go">View on the App Store</span></a></li>
+      <li><a class="tile matcha" href="https://apps.apple.com/app/id6809574669"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 44H92Q92 104 54 104Q16 104 16 44Z" fill="#fff"/><path d="M92 54Q114 52 108 70Q104 82 87 82" fill="none" stroke="#fff" stroke-width="8"/><ellipse cx="54" cy="45" rx="38" ry="10" fill="#C6E59B"/><path d="M42 28Q36 20 42 10M62 28Q56 20 62 10" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/></svg><h3>Matcha Shop Tycoon</h3><p class="kind">Business game</p><p>Set prices, manage cash, and franchise a matcha shop.</p><span class="go">View on the App Store</span></a></li>
+      <li><div class="tile more"><b>+8</b><h3>More soon</h3><p>EconQuest, LedgerQuest, Math Quest, ʻŌleloQuest, Cashflow, Derivatives 101, Nova Swarm, and Corvale.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="models">
+  <div class="wrap">
+    <h2>Finance models</h2>
+    <ul class="models">
+      <li class="tile indigo"><p class="fig">17.3% IRR</p><h3>OpenText leveraged buyout</h3><p>A full LBO model with a debt schedule and cash sweep, returning 2.2x MOIC.</p></li>
+      <li class="tile orange"><p class="fig">32% dilutive</p><h3>Mondelez and Hershey merger</h3><p>A hypothetical $64.8B deal with sources and uses. It dilutes EPS by 32% in year one, even with $1B in synergies.</p></li>
+      <li class="tile wine"><p class="fig">3 segments</p><h3>SpaceX IPO valuation</h3><p>A segmented DCF that values Starlink, launch services, and Starship separately.</p></li>
+      <li class="tile yellow"><p class="fig">$100M</p><h3>Petrides Fund</h3><p>A hypothetical income fund with an options overlay, stress-tested across price scenarios.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Data and code</h3><ul><li>Python (NumPy, Pandas, Matplotlib)</li><li>Statistics and calculus</li><li>Swift, SwiftUI, and Xcode</li><li>AI tools</li></ul></div>
+      <div><h3>Finance</h3><ul><li>Excel modeling (LBO, M&amp;A, DCF)</li><li>Financial statements</li><li>Options pricing</li></ul></div>
+      <div><h3>Working with people</h3><ul><li>Communication</li><li>Public speaking</li><li>Time management</li><li>English and Spanish</li></ul></div>
+      <div><h3>Off the clock</h3><ul><li>Mountain biking</li><li>Skiing</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="goals">
+  <div class="wrap">
+    <h2>Where I&rsquo;m headed</h2>
+    <div class="prose">
+      <p>My goal is to build a career in data science, finance, or actuarial science, ideally one that lets me use all three to help people make better decisions with uncertain information. What connects them is a single question: how do you reason well when you cannot know what happens next?</p>
+      <p>I already practice this outside of class. I trade options, which means constantly estimating probabilities and sizing risk. Building apps on my own taught me to take a messy idea all the way to a working product that real people use.</p>
+      <p>The job postings that interest me keep asking for Python, SQL, statistics, and the ability to explain results to people who are not technical. I am building Python and statistics through my coursework, and communication is the skill I want to push hardest.</p>
+      <p>My short-term goal is an internship in summer 2027, so I can see which field I am best at and enjoy most. Longer term, I want to be the person who can both build the model and explain it to the people relying on it.</p>
+    </div>
+  </div>
 </section>
 </main>
 
-<footer>
+<footer class="contact" id="contact">
   <div class="wrap">
-    <div>
-      <a href="https://github.com/nicopetrides123-lgtm">GitHub</a>
-      <a href="https://www.linkedin.com/in/nicolas-petrides">LinkedIn</a>
-    </div>
-    <a href="/legal/">Privacy policies &amp; terms</a>
+    <h2>Hiring for summer 2027? I&rsquo;d like to hear from you.</h2>
+    <div class="cta"><a class="btn solid" href="https://www.linkedin.com/in/nicolas-petrides">Message me on LinkedIn</a><a class="btn" href="/resume.pdf">Resume (PDF)</a><a class="btn" href="https://github.com/nicopetrides123-lgtm">GitHub</a></div>
+    <p class="fine"><a href="/legal/">Privacy policies &amp; terms</a> for my apps</p>
   </div>
 </footer>
 
